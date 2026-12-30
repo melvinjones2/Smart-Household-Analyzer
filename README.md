@@ -1,3 +1,5 @@
+This project was created in collaboration with [Shristi Thapaliya](https://github.com/sthapaliya1) and [Jeffery Biswas](https://github.com/JefferyBiswas).
+
 # 🌿 EcoPulse — Smart Household Energy Analyzer
 
 **Smarter Energy. Better Living.**
